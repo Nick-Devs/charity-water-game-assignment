@@ -46,7 +46,7 @@ body {
   border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
 }
 
-@import url('https://fonts.cdnfonts.com/css/proxima-nova'); /* Safe CDN for Proxima Nova */
+@import url('https://fonts.cdnfonts.com/css/proxima-nova');
 
 footer {
   text-align: center;
@@ -70,4 +70,69 @@ footer a {
 
 footer a:hover {
   text-decoration: underline;
+}
+
+#menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to top, #5cb85c 10%, #b3d9ff 90%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Proxima Nova", sans-serif;
+    color: #004466;
+    text-align: center;
+    z-index: 20;
+}
+
+    #menu h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    #menu p {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+#difficulty-buttons button {
+    margin: 10px;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background-color: #00aaff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    #difficulty-buttons button:hover {
+        background-color: #0077cc;
+    }
+
+#countdown {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 120px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 15;
+    transition: opacity 0.3s ease;
+}
+
+.hidden {
+    display: none;
 }

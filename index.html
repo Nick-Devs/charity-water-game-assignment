@@ -44,31 +44,30 @@
   </style>
 </head>
 <body>
-  <div id="game">
-    <img id="gameLogo" src="./images/logo.jpg" alt="Catch the Water Logo" />
+    <div id="menu">
+        <h1>Catch the Water</h1>
+        <p>Select Difficulty</p>
+        <div id="difficulty-buttons">
+            <button data-difficulty="easy">Easy</button>
+            <button data-difficulty="normal">Normal</button>
+            <button data-difficulty="hard">Hard</button>
+        </div>
+    </div>
 
-    <div id="score">Score: 0</div>
-    <div id="bucket"></div>
-  </div>
+    <div id="countdown" class="hidden"></div>
 
-  <footer>
-    <a href="https://www.charitywater.org/" target="_blank">charity: water</a> |
-    <a href="https://www.charitywater.org/donate" target="_blank">Donate</a>
-    <img id="footerLogo" src="images/logo.jpg" alt="Catch the Water Logo" />
-    <style>
-    #footerLogo {
-      position: absolute;
-      bottom: 10px;
-      right: 20px;
-      width: clamp(100px, 15vw, 200px);
-      height: auto;
-      opacity: 0.8;
-      user-select: none;
-      pointer-events: none;
-    }</style>
+    <div id="game">
+        <img id="gameLogo" src="./images/logo.jpg" alt="Catch the Water Logo" />
 
-  </footer>
+        <div id="score">Score: 0</div>
+        <div id="bucket"></div>
+    </div>
 
-  <script src="script.js"></script>
+    <footer>
+        <a href="https://www.charitywater.org/" target="_blank">charity: water</a> |
+        <a href="https://www.charitywater.org/donate" target="_blank">Donate</a>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
